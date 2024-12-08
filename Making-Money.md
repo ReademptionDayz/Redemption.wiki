@@ -175,7 +175,7 @@ Wild animals roam around the map, kill them and skin them to sell their pelts th
 
 It is worth noting:
 Pelts can be sold for full price regardless of condition (unless ruined)
-[Player Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops#player-called-airdrops-flare) spawn wolves and bears and skinning them can be quite profitable
+
 
 ## Teddy Bears
 Teddy bears spawn around the map randomly in all zones.
