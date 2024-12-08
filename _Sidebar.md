@@ -1,1 +1,0 @@
-https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building
