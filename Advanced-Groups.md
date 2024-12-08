@@ -8,7 +8,6 @@ This page will aim to help explain these features.
 With this mod comes the ability to see party members, and map markers on the compass, group banking, active event markers, split your squad into groups, in group rankings and UI customisation.
 
 ## Quick Pins
-- [No Build Zones](#No-Build-Zones)
 - [ATM Map Ping](#ATM-Map-Ping)
 - [Dynamic Event Ping](#Dynamic-Event-Ping)
 - [Group Account](#Group-Account)
@@ -16,15 +15,7 @@ With this mod comes the ability to see party members, and map markers on the com
 - [Group Ranks](#Group-Ranks)
 - [Party UI](#Party-UI)
 
-### No Build Zones
 
-With in the settings (explained below) You will have the option to show No build zones. As well as our rules about building near coast etc, there is now enforced no build zones around the map.
-
-For example NWAF:
-
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/NoBuildZone.png" alt="No Build Zone" style="zoom:80%;" />
-
-As you can see the hatches mean you can not place a land claim pole here and it will stop you from building in these zones dotted around the map.
 
 ### ATM Map Ping
 
