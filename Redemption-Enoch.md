@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Wiki/RedemptionLogoFull.png" height=300 align:center alt="Redemption">
+<img src="https://github.com/user-attachments/assets/16fb41a7-2cad-4fe7-8964-2b9fe830aa5d" height=800 align:center alt="Redemption">
 </p>
 
 Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.gg/reddayz).  
