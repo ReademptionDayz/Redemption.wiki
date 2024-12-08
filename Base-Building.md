@@ -1,114 +1,116 @@
-## Raiding Details
+This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/1031015369634218004/1032082982820925462) in the Discord.
 
-| Raid Tool| Details | Raid Time |  Preview | 
-| :-: | :-: | :-: | :-: |
-| Homemade Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_ | 7 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7889629a-ab61-4586-97ef-e72029b2fe4e.png" width="150x150"/> | 
-| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="180x180" />|  
-| Raid Hacksaw | Used to raid Tents | 10 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
-| Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
-| Garage Hacking Tool | Used to hack garages | 10 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> |
+On Redemption we use BaseBuildingPlus building.
 
-***
+## Claiming Land
 
-### Storage Raiding 
+More details on flagpoles here! - [Flagpole FAQ's](https://github.com/RedemptionUK/RedemptionWiki/wiki/Flagpole-FAQ's)
 
- - How To Use 
+To build your base you must claim the land first, You will have to create a group first before-hand, By pressing P and creating a group in this menu. 
+Then you may place a **Territory Flag Pole** , this can be bought at a safezone or black market.
+Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
 
- -```First is to find raiding table and batterys```
+Once placed, you and your group will have access. Be sure to have all players promoted to member or above otherwise they cannot use your territory.
 
-<img src="https://github.com/user-attachments/assets/81e54531-9d4c-40e2-8e90-c01554d0b590" width="500x500" />
+## No Build Zone
 
- -```Once you have these it will take a total of two batteries for the tablet to be usable.  It does hold up to 5 batteries at one time.```
+With in the map there is some locations that is a no build zone these are listed and shown here 
+> <img src="https://github.com/user-attachments/assets/0343c9ad-0ce8-4f9c-8aa9-d66460ccfc66" width="1000x1000" />
 
- -```To start the hack you will need to go up to the storge click and hold for 10 seconds.  Once done it will show up on your screen```  
-<img src="https://github.com/user-attachments/assets/ebc9ddf3-f9a3-485d-a96b-2e4d70251b72" width="500x500" />
-<img src="https://github.com/user-attachments/assets/a392ef51-d830-4304-8e4c-49474917b5d8" width="500x500" />
+## Tools
 
- -```Next is to stay with in 10 meters of the storge that is being hacked without dropping or putting the tablet in your inventory (This takes 10 mins to hack one storge).  If you do go to far or drop the tablet it will stop the hack and you will need to start it again (This does not reset the hack time and you can keep going from where u left off).```
+## All tools that are necessary to set up a base:
 
-<img src="https://github.com/user-attachments/assets/8916604b-bc12-49ad-bb9e-ca107d36eebe" width="500x500" /> 
-<img src="https://github.com/user-attachments/assets/2839206a-e817-403f-85f9-7f59bea68f54" width="500x500" /> 
-<img src="https://github.com/user-attachments/assets/1ec74e63-fd0d-4e7c-b080-e15a7bbc3333" width="500x500" /> 
+- Hatchet or Splitting Axe
+- Hammer
+- Handsaw
+- Shovel
+- Nails
+- Planks
+- Logs
+- Workbench
+- Blueprint Book
 
+## How does building work?
 
+Check out this [BaseBuildingPlus Video](https://www.youtube.com/watch?v=eLuLyq70z4I&t=285s) that should help you properly understand how to set up a base. 
 
-
-
-***
-
-### Crafting C4
-| Homemade Breaching Charge| Heavy Breaching Charge|
-| :-: | :-: |
-| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="300x300" />| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="300x300" /> |
-
-***
-
-### Raid Tool Tiers 
-
-- Tier 1 door/gate = 1x Heavy or 1x Homemade
-- Tier 2 door/gate = 1x Heavy or 2x Homemade
-- Tier 3 door/gate = 1x heavy or 2x Homemade
+Here is a link with all building recipes also! - https://basebuildingplus.fandom.com/wiki/Building_Recipes 
 
 
+Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
 
-> ### Important notes: 
-> - **Multiple C4 can be placed at one time**
-> - **Doors, Gates, & Hatches can be raided**
+## Tier 3 construction
 
-***
+Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around Chernarus, however, they can also be made using Concrete Mix and a Cement Mixer.
 
-### Raiding Rules
+To make bricks, you must first find bags of cement and a cement mixer.
 
- - C4/Raid Tools is WEEKEND ONLY/Friday-16:00 to Monday-00:00 (UK/Server Times)
- - A raid starts when the first C4 has been placed on the door
- - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
- - The 45 minute timer is restarted each time a door/gate is destroyed
- - Its the players responsibility to keep track of that 45 minutes (attackers & defenders)
- - If you have any problems regarding this please create a ticket
+To operate the cement mixer, you need 2 bags of concrete mix, a car/truck battery and metal wire. 
 
-**ATTACKING / DEFENDING** <br>
- - If you start attacking or defending with 5 players. You need to finish with those 5 players
- - You are not allowed to switch out players/no substitutions can be used
- - If 1 player needs to log out another player CANNOT fill that spot
+> Note: It will only work with 2 bags of concrete mix
 
-**Soft Side raids are exempt from the 45 minute rule:** <br>
- - If you log in and you notice your base has been softsided you cannot re-build until you have cleared out your entire base
+### Cement mixer locations 
 
-**Base owners cannot log out with their gear whilst actively being raided, this is Combat Logging** <br>
- - Protect your loot/base or F11 before leaving the game
- - This rule also applies to raiders/attackers, you are not allowed to log off inside an enemies base unless it is a restart
+- Cherno 
+- Elektro 
+- Severograd 
+- Tolponiki 
+- Solnechny
+- Zelenogorsk
+- Novod
 
-**Raiding needs to be done in a realistic way:** <br>
- - No item stacking/use of floating objects can be used
- - No use of glitches (dismantling through walls, accessing tents, vaulting/crawling through any kind of window)
- - Windows in vanilla buildings are always considered "open"
- - Use them as you wish, we will not be held responsible for poor base building (cover them up)
- - Boosting is allowed (unlimted player boosts)
- - You CANNOT stand on top of a hovering helicopter (be realistic)
+## Codelocks
 
-**Vehicle usage during raids**
- - Cars/Trucks/Anything with wheels
- - These vehicles are permitted for transportation of players & loot
- - Boosting off vehicles any of these vehicles is permitted as long as it follows the above rules
+Codelocks can only be found anywhere through out the map.
 
-```Helis```
+They can be combined to fully built doors, hatches or a deployed tent.
 
- - These vehicles are only permitted for transportation of players & loot
- - THIS INCLUDES DROP OFFS ON BASE ROOFS (not sure why we have to state this but we do)
- - No boosting off them, no hovering next to windows, no using them to plant C4 or anything in between
+## Peaks 
 
-**No griefing bases** <br>
- - This includes but is not exclusive to:
- - You are only permitted to dismantle structures as a path to get inside a base (access only)
- - The base structure must stay in tact, anything dismantled other than access is a rule violation
- - Dropping loot on the floor from any storage to purposely despawn it without taking the storage
- - This also includes deleting items using a trashcan (we can check logs)
- - Taking over other clans/groups bases is disabled
- - You are not allowed to attach CodeLocks in other clans/groups bases
- - Do not block players in bases using vehicles
- - Ruin items (attackers/defenders)
+Build however you want with your base (half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!) The following peaks are strictly prohibited on the Redemption server:
 
-**Players must contact an admin during a raid if:** <br>
- - You are unable to place a C4 or Homemade Breaching Charge on a Door / Floor/Roof hatch/Window
- - If you notice Illegal parts in the base
-  
+- NO "Toe Peaks"
+- NO "Grenade Holes" (throwing a Grenade were the attacker cant see you)
+
+
+These restrictions are enforced. Please adhere to these rules to contribute to a positive gaming experience for all players! 
+
+
+## Base Building Rules
+
+**Free Standing Bases:**
+ - Bases can be built however you wish as long as they fall within your plotpole radius
+ - When you are no longer able to build, you have reached your plotpole radius
+ - If you try to move your flag, anything outside the plotpole radius will despawn
+
+ **Pre-existing Structure Base Building:**
+ - Bases built in existing buildings may not exceed more than 2 floors above the roof
+ - They also must adhere to the plotpole radius limit to avoid despawning (as above)
+
+ **Basic Base Building:**
+ - No stacking walls, tents or base build items
+ - No blocking tent doors with walls - Players width minimum
+ - All loot must be accessible by raiding (any un-raidable walls/tents hiding loot or blocking entrances will be deleted)
+ - Build however you want with your base (half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!)
+**You may NOT build or USE these**
+ - NO Windows facing a Military locations/Events/KeyCard rooms etc
+ - NO "Toe Peaks"
+ - NO "Grenade Holes" (throwing a Grenade were the attacker cant see you)
+ - NO "Force Animation" (force people to vault/crawl/climbing etc.)
+ - Bases built around ladders must not have doors/gates/windows facing the ladder
+ - Creating traps in your base, barbed wire traps or parkour access is not permitted
+ - No blocking main roads/bridges
+
+ **CodeLocks:**
+ - Maximum of x20 code locks per base
+ - x12 code locks for doors/gates
+ - x8 code locks for Storages
+ - Do not share your base codes with other clans/groups/players
+ - No comp will be offered for any loss under these circumstances
+
+
+
+If unsure about any of these rules, Please reach out to the staff team via a ticket in discord. 
+
+If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
