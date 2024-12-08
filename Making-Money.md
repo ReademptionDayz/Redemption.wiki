@@ -15,8 +15,7 @@ You get that plus any gear from killing a player so this is usually most peoples
 * [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
-* [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
-* [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
+
 
 ## Dog Tags
 Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.  
@@ -206,11 +205,5 @@ Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic 
 | <img src="https://imgur.com/3VaqNlE.png" width="200x200" />| Blood | 
 | <img src="https://imgur.com/UeqlBVN.png" width="200x200" />| Night | 
 
-For full details on Gems please visit our [Gem](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) section on the wiki!
 
 
-## ATM Robbery
-Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs spawn dynamically. 
-You will need to go to the locations and check to see if they are active or not.
-
-> We have moved this section to it's own page, please click [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery).
