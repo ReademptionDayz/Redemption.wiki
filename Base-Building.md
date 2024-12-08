@@ -4,7 +4,7 @@ On Redemption we use BaseBuildingPlus building.
 
 ## Claiming Land
 
-More details on flagpoles here! - [Flagpole FAQ's](https://github.com/RedemptionUK/RedemptionWiki/wiki/Flagpole-FAQ's)
+More details on flagpoles here! - [Flagpole FAQ's](https://github.com/ReademptionDayz/Redemption/wiki/Flagpole-FAQ's)
 
 To build your base you must claim the land first, You will have to create a group first before-hand, By pressing P and creating a group in this menu. 
 Then you may place a **Territory Flag Pole** , this can be bought at a safezone or black market.
