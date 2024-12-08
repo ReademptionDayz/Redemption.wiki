@@ -1,4 +1,4 @@
-This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/1031015369634218004/1032082982820925462) in the Discord.
+This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/1247527104141070417) in the Discord.
 
 On Redemption we use BaseBuildingPlus building.
 
@@ -15,7 +15,7 @@ Once placed, you and your group will have access. Be sure to have all players pr
 ## No Build Zone
 
 With in the map there is some locations that is a no build zone these are listed and shown here 
-> <img src="https://github.com/user-attachments/assets/0343c9ad-0ce8-4f9c-8aa9-d66460ccfc66" width="1000x1000" />
+> <img src="https://github.com/user-attachments/assets/6cb77736-0c6b-46bc-bd9e-d34d8efe5984" width="1000x1000" />
 
 ## Tools
 
@@ -52,13 +52,8 @@ To operate the cement mixer, you need 2 bags of concrete mix, a car/truck batter
 
 ### Cement mixer locations 
 
-- Cherno 
-- Elektro 
-- Severograd 
-- Tolponiki 
-- Solnechny
-- Zelenogorsk
-- Novod
+- Topolin 
+- Grabin 
 
 ## Codelocks
 
