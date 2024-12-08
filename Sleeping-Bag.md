@@ -18,6 +18,5 @@ On Redemption, we have unique settings that in our eyes balance this mod.
 
 To spawn at a **Sleeping Bag**, simply scroll to the bottom of the **Spawn Select Menu** and press `Spawn Here` on your bag.
 
-<img src="https://imgur.com/pC1T1Jj.png" alt="Pack Sleeping Bag" style="zoom:45%;" />
 
 > **WARNING: **Sleeping Bags** have a 7 day lifetime. If they despawn we are not obligated to compensate you for any lost items within your bag.** 
