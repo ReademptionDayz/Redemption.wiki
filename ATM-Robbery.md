@@ -2,7 +2,7 @@
 **ATM Robbery** is a mod by LBmaster - ATMs are all across the map and spawn dynamically per server restart. You will need to go to the locations and check to see if they are active or not. There must be a total of 25 Players on to do a Robbery.
 
 
-ATMs look the same as the ones inside of our Pulk, Klen & Altar Safezones.
+ATMs look the same as the ones inside of our Safezone.
 Here is a picture below if you are a new player.
 
 <img src="https://imgur.com/OcTc4fh.png" width="1020" />
@@ -20,12 +20,4 @@ ATM rewards are from a minimum of 50K to a maximum of 120K (making this event a 
 
 ### Locations
 Here is a list of possible ATM spawn locations:
-- Krasnostav (Pub)
-- Grishino (PD)
-- Zeleno (PD)
-- Stary (Market)
-- Pustoshka (Market)
-- NWAF (Camo, AutoTrader)
-- VMC (Camo)
-- Novy Sobor
-- Lopatino
+- Classified 
