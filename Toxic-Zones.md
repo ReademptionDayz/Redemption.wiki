@@ -2,11 +2,11 @@
 
 Toxic zones are marked on the map in yellow, they are your best chance of the highest tier loot on the server, such as Suppressors, Heavy Vests and even high tier weapons!
 
-The Toxic Zone is located just **Alter** (_Shown Below_)
+The Toxic Zone is located far south **Power Plant** (_Shown Below_)
 
 
 ## Picture 
-![image](https://github.com/user-attachments/assets/ba4b4a9d-3bc5-45db-b646-f1b02c496944)
+![image](https://github.com/user-attachments/assets/fec770e3-2445-4089-8f7f-d9429b7db69a)
 
 
 ### Items Needed to enter
@@ -21,7 +21,6 @@ The Toxic Zone is located just **Alter** (_Shown Below_)
 
 
 ## Map Marker
-![image](https://github.com/user-attachments/assets/60787bd8-6cc2-4ab2-a769-785489e21894)
-
+![image](https://github.com/user-attachments/assets/c144b9af-e327-4552-8c78-808065ebb23e)
 
 
