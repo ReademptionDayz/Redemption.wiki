@@ -6,7 +6,7 @@
 | Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="180x180" />|  
 | Raid Hacksaw | Used to raid Tents | 10 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
 | Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
-| Garage Hacking Tool | Used to hack garages | 10 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> |
+
 
 ***
 
