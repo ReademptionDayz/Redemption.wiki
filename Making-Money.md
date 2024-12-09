@@ -34,9 +34,9 @@ By far the quickest and easiest way of gaining quick cash, with the drawback of 
 
 ### Locations
 
-The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:  
-* Tisy Military
-* Tri Kresta
+The best loot spawns within Tier 4 Military loot areas. You can find these all far South:  
+* Bunker
+* Toxic
 
 ### Items to look out for
 
