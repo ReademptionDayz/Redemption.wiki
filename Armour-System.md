@@ -1,46 +1,76 @@
 
 # Vests 
 
-### 65%
+### 73%
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Plate Carrier Vest| Holster, Pouches, 4 grenades | 65% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2622eb08-b707-43ac-9adb-efeb57e6836d.png" width="300x400" /> |
+| JPC | Holster, Pouches, 4 grenades | 73% Damage Reduction | <img src="https://github.com/user-attachments/assets/5f4c4281-db9e-4cd2-8045-a1a63fde3260" width="300x400" /> |
 
-### 77%
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: | 
-| Tactical Vest | Holster, Pouches, and Canteen | 77% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/549516fd-3045-4e1a-a8a1-e6396fb14c8e.png" width="300x400" /> |
-
-
-### 85% 
+### 76%
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Heavy Plate Carrier| Holster, Pouches, 4 grenades | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/eec57bc7-b022-4544-b92e-ca3550dbc108.png" width="300x300" /> |
-| Thor Vest | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 85% Damage Reduction <br><br> _Slightly buffed melee and explosion protection_ | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/1531bc9c-cddc-4cb9-b1af-8cf4076924bd.png" width="300x400" /> |
+| Light | Holster, Pouches, and Canteen | 77% Damage Reduction | <img src="" width="300x400" /> |
+
+
+### 80% 
+
+| Vest Type | Attachment Slots | Protection Value |  Preview |
+| :-: | :-: | :-: | :-: | 
+| TACTEC | Holster, Pouches, 4 grenades | 80% Damage Reduction | <img src="https://github.com/user-attachments/assets/42031390-f4a1-4468-ba96-8192e2b7e12f" width="300x300" /> |
+
+
+### 85%
+
+| Vest Type | Attachment Slots | Protection Value |  Preview |
+| :-: | :-: | :-: | :-: |
+| DCS | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 85% Damage Reduction <br><br> _Slightly buffed melee and explosion protection_ | <img src="https://github.com/user-attachments/assets/27396edb-c4db-4e52-a905-10e75a20ab3a" width="300x400" /> |
+
+
+### 87%
+
+| Vest Type | Attachment Slots | Protection Value |  Preview |
+| :-: | :-: | :-: | :-: |
+| COMPACT | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 87% Damage Reduction <br><br> _Slightly buffed melee and explosion protection_ | <img src="" width="300x400" /> |
+
 
 
 # Helmets 
 
-### 60% 
+### 73% 
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Assault Helmet | Visor | 60% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c0b15f63-cdc2-4756-bcad-d539d96d28a7.png" width="300x400" /> |
-| Ops Core Helmet | NVG's + Torch | 60% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2bb668a5-3423-4508-a794-c730cd78f545.png" width="300x400" /> |
+| Tactical | NVG | 73% Damage Reduction | <img src="https://github.com/user-attachments/assets/50928800-0a53-49fe-9121-c461e6a1a42e" width="300x400" /> |
 
-### 75% 
+
+### 79% 
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Ops-Core Armoured Helmet | N / A | 75% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dbceacb3-44a6-4c20-8157-7d20363b0b86.png" width="300x400" /> |
+| Mando | NVG | 79% Damage Reduction | <img src="https://github.com/user-attachments/assets/3df964b9-6bb1-4b8c-9ec6-c90046a4bdfb" width="300x400" /> |
+
+
+### 81%
+
+| Helmet Type | Attachment Slots | Protection Value |  Preview |
+| :-: | :-: | :-: | :-: | 
+| MASKA | N / A | 81% Damage Reduction | <img src="https://github.com/user-attachments/assets/d1269dda-dfcf-4654-95fc-25a924b64c80" width="300x300" /> |
+
+
+### 83%
+
+| Helmet Type | Attachment Slots | Protection Value |  Preview |
+| :-: | :-: | :-: | :-: | 
+| COMBAT | NVG | 83% Damage Reduction | <img src="https://github.com/user-attachments/assets/a999f2df-fa18-4847-b41a-1521f5890cbe" width="300x300" /> |
+
+
 ### 85%
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Altyn Helmet | N / A | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6d4b5f71-dd7e-4f0c-bed5-7cec6b35cea1.png" width="300x300" /> |
-| Mandalorian Helmet | Torch | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6fb22dca-f765-43be-a334-dc758abc408e.png" width="300x300" /> |
+| SCI-FI | NVG | 85% Damage Reduction | <img src="https://github.com/user-attachments/assets/d32844d0-554e-4545-a49f-3c4f02ed4fe8" width="300x300" /> |
+
 
 
