@@ -20,4 +20,8 @@ ATM rewards are from a minimum of 50K to a maximum of 120K (making this event a 
 
 ### Locations
 Here is a list of possible ATM spawn locations:
-- Classified 
+- AIRFIELD BIG ATC
+- LEMBROK
+- DRUGS
+- BOREK
+- Zalesie
