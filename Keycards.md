@@ -1,55 +1,23 @@
 ## Overview 
 
-**Usage:** These keycards are used to access special areas and locked doors around the map.
+**Usage:** These keycards are used to access special locked doors around the map.
 
-**Spawn Location:** Keycards/Keys can be found in server events and scattered throughout the map of Chernarus.
+**Spawn Location:** Keycards/Keys can be found in server events and scattered throughout the map of Livonia.
 
-
-
-## Keycard Locations 
+![image](https://github.com/user-attachments/assets/a9a4d0bf-6607-4a55-8c0c-2b430aaad6a5)
 
 
-| Keycard room Level | Locations | Loot | Preview | 
-| :-: | :-: | :-: | :-: |
-| **TIER 1**| VMC, Gvozdno | _Classified_ |<img src="https://github.com/user-attachments/assets/b6588505-11f5-4ccb-9cbf-bd2415e5bc04" width="300x300" />| 
-| **TIER 2** | NEAF, Zelenogorsk Military | _Classified_ |<img src="https://github.com/user-attachments/assets/f2995924-12a8-466d-bbd4-4d48b6d94ba7" width="300x300" />| 
-| **TIER 3** | Pushtoska Chapel, Zaprudnoye Military | _Classified_ |<img src="https://github.com/user-attachments/assets/39e84a58-ffbe-4343-8a1c-f971872a3b68" width="300x300" />| 
-| **TIER 4**|  Bash | _Classified_ |<img src="https://github.com/user-attachments/assets/e3f03207-f721-4e61-af30-fb444aba3f7f" width="300x300" />| 
-| **TIER 5**| Tisy | _Classified_ |<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
-| **Toxic**| North of Tri Kresta Military | _Classified_ |<img src="https://github.com/user-attachments/assets/1c2fb4e4-9b86-44c3-b1c7-d0803e6f2eae" width="300x300" />|
-> For exact locations see the map below
+## Loot Room Keycard Locations 
 
-
-## Redemption KeyCard Location Map 
-
-![image](https://github.com/user-attachments/assets/948f995e-ae02-43bb-81d6-53790a58c0d0)
-
-
-## Loot Room Keys
-There is a total of 20 loot rooms throughout the the map. Each room will spawn a number of redemtion crates full of random Loot(even raid tools and tappers).
-
-| Preview  |  
-| :-: |
-|<img src="https://github.com/user-attachments/assets/0afd6429-3f44-4ad6-ad3e-28b6b1a868e7" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/5837a44f-9138-42f7-a251-06223e88263b" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/bae3e7e3-ec2d-4964-95ab-1939b08eb6c2" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/0dc5e711-97a8-4879-8eb7-854e92e5d6b6" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/13142a1e-117d-4c2d-ac23-d1cc6ff324e3" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/359364ae-3d77-4b86-855a-6fb2c4bda37d" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/54cfd727-4fe6-4d88-9429-09c41be3f845" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/e1d8ec13-33a1-4dca-bd40-77e6450d1ccc" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/5f97be37-dd1d-4742-97d7-230439881fb3" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/c3f13f3f-df83-43b5-8c41-9c62f3769d5c" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/3fd89bd2-8483-4c82-af39-54ad81a486c8" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/7c6b6155-24ba-411e-a644-7b2a1694492c" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/7bd0ea09-8028-4a80-8779-f16d94ead7cf" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/0cd83be9-6458-4158-ae40-473651227ba7" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/75fcdad9-1d19-478c-8a84-6d987ce0422b" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/33b1f715-e0dc-4daa-ba5a-a022aca4c7ff" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/21812ae1-6633-4c4a-9c08-91e781e0fb85" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/206561db-ca65-4920-a45c-0f1b407dd7f6" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/742dfe95-fa0a-4fae-8e38-fb8c62bf1bae" width="300x300" />|
-|<img src="https://github.com/user-attachments/assets/05a59b66-74a7-441c-a7a5-6456a1c40bad" width="300x300" />|
-
-
-
+| Locations | Loot | Preview | 
+| :-: | :-: | :-: |
+| **Grabin**| Random Loot |<img src="https://github.com/user-attachments/assets/ee971cb1-681a-4956-bb5c-43778406dcf7" width="300x300" />| 
+| **Brena** | Random Loot |<img src="https://github.com/user-attachments/assets/06b08167-a64e-4ce9-9139-1d89ebe96454" width="300x300" />| 
+| **Dolnik** | Random Loot |<img src="https://github.com/user-attachments/assets/8918cdc7-6052-43b4-acef-e1e285649d7c" width="300x300" />| 
+| **Gieraltow**|  Random Loot |<img src="https://github.com/user-attachments/assets/3553a652-1c5f-4378-993a-aef308a3be89" width="300x300" />| 
+| **Nadbor Mill**| Random Loot |<img src="https://github.com/user-attachments/assets/c223dd36-4893-404e-bf3a-4a232fd2a7dc" width="300x300" />|
+| **North of Pnlkrabiec**| Random Loot |<img src="https://github.com/user-attachments/assets/84849b52-b492-4200-9bc1-c1d62d8e3a36" width="300x300" />|
+| **Polana**| Random Loot |<img src="https://github.com/user-attachments/assets/02843631-f2c2-4b63-8c64-f144bc63f0ee" width="300x300" />|
+| **Radacz**| Random Loot |<img src="https://github.com/user-attachments/assets/a07ec9eb-9cea-414f-ab62-3d9254bbbf96" width="300x300" />|
+| **Sarnowek**| Random Loot |<img src="https://github.com/user-attachments/assets/c8223748-6fd4-48d9-aaa4-68d6ff621a8c" width="300x300" />|
+| **Zalesie**| Random Loot |<img src="https://github.com/user-attachments/assets/d014ff68-a051-4c8f-8bab-46b9cb7850e4" width="300x300" />|
