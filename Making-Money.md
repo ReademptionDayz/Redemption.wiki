@@ -51,7 +51,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * Scar-H
 * MK14 EBR
 * MCX Spear
-* Heavy Plate Carriers / Thor Vests
+* Heavy Plate Carriers
 * Altyn Helmets
 * .308 Suppressor
 * .338 Suppressor
