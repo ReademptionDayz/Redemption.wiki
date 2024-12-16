@@ -20,7 +20,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Airdrops](https://github.com/ReademptionDayz/Redemption/wiki/Airdrops)
 - [KOTH]()
 - [ATM Robbery](https://github.com/ReademptionDayz/Redemption/wiki/ATM-Robbery)
-- [Keycard/Keys](https://github.com/ReademptionDayz/Redemption/wiki/Keycards)
+- [Keycards](https://github.com/ReademptionDayz/Redemption/wiki/Keycards)
 - [Heli Crash Sites]()
 
 ### Weapons
