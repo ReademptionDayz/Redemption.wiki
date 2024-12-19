@@ -9,7 +9,7 @@ Here is a picture below if you are a new player.
 
 ATMs can be robbed every 2 hours. Simply walk up to the ATM and press and Hold `f` to "Rob ATM", as shown above. Once the robbery is in process you will need to stay within **15 meters** of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM, you'll have to grab the cash from it.
 
-ATM rewards are from a minimum of 50K to a maximum of 120K (making this event a PvP hotspot so be prepared to fight your way out).
+ATM rewards are from a minimum of 20K to a maximum of 70K (making this event a PvP hotspot so be prepared to fight your way out).
 
 ### Details
 - If a player dies or moves outside of the 15 meter radius during the ATM event, no one else can rob that ATM for 2 hours. However, you are free to move on to another ATM on the map.
