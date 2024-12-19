@@ -2,15 +2,8 @@
 When you Buy a Car or a Heli and you'll get a receipt in your inventory. 
 You can throw the receipt (yes, you’re right, throw it like a PokeBall) and it will deploy the car when it reaches the ground. Make sure the area where you are placing it is clear, also make sure you are inside of the safe zone when you throw it. 
 
-## Car Codelock 
 
-### Setup
-
-1. Once you've purchased your new vehicle, get in and drive it a couple of meters in front of you. 
-2. Get out of the vehicle, and `Scroll Wheel` on the driver door for a option to 'Set Pin'. 
-3. Enter a memorable code and now your car is safe! 
-
-> Note: When storing your vehicle in your [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage), you will have to re-enter your code.  
+> Note: When storing your vehicle in your [Car-Storage](https://github.com/ReademptionDayz/Redemption/wiki/Car-Storage), you will have to re-enter your code.  
 
 ## Helicopters
 
@@ -18,7 +11,7 @@ At Redemption, we exclusively use **Red Falcon Helis**.
 
 ### Where to Buy
 
-You can find helis as there only a world spawned item.**. 
+You can find helis and armor vehicles as there only a world spawned item.**. 
 
 ### Tutorial
 
