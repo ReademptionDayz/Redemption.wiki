@@ -63,7 +63,7 @@
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
  - The 45 minute timer is restarted each time a door/gate/hatch destroyed
  - Its the players responsibility to keep track of that 45 minutes *(attackers & defenders)*
-   - You need to clear out your entire base(The inside) before your allowed to build back!
+   - You need to clear out your entire base(The inside) before your allowed to rebuild!
    - If you log back in, and see your base has been raided. Clear out your entire base before you rebuild!
    - If you have any problems regarding this please create a ticket
    - Do not block players in bases using vehicles *(attackers/defenders)*
