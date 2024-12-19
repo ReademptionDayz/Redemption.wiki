@@ -1,38 +1,6 @@
 
 # Vests 
 
-### 73%
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: | 
-| JPC | Holster, Pouches, 4 grenades | 73% Damage Reduction | <img src="https://github.com/user-attachments/assets/5f4c4281-db9e-4cd2-8045-a1a63fde3260" width="300x400" /> |
-
-### 76%
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: | 
-| Light | Holster, Pouches, and Canteen | 77% Damage Reduction | <img src="" width="300x400" /> |
-
-
-### 80% 
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: | 
-| TACTEC | Holster, Pouches, 4 grenades | 80% Damage Reduction | <img src="https://github.com/user-attachments/assets/42031390-f4a1-4468-ba96-8192e2b7e12f" width="300x300" /> |
-
-
-### 85%
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: |
-| DCS | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 85% Damage Reduction <br><br> _Slightly buffed melee and explosion protection_ | <img src="https://github.com/user-attachments/assets/27396edb-c4db-4e52-a905-10e75a20ab3a" width="300x400" /> |
-
-
-### 87%
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: |
-| COMPACT | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 87% Damage Reduction <br><br> _Slightly buffed melee and explosion protection_ | <img src="" width="300x400" /> |
 
 
 
