@@ -74,36 +74,43 @@ These restrictions are enforced. Please adhere to these rules to contribute to a
 
 ## Base Building Rules
 
-**Free Standing Bases:**
- - Bases can be built however you wish as long as they fall within your plotpole radius
- - When you are no longer able to build, you have reached your plotpole radius
- - If you try to move your flag, anything outside the plotpole radius will despawn
+### Base Building Rules
 
- **Pre-existing Structure Base Building:**
- - Bases built in existing buildings may not exceed more than 2 floors above the roof
- - They also must adhere to the plotpole radius limit to avoid despawning (as above)
-
- **Basic Base Building:**
+- **[BB-01]**  **Free Standing Bases**:
+  - Bases can be built however you wish as long as they fall within your plotpole radius (25meters)
+  - When you are no longer able to build, you have reached your plotpole radius
+   - If you try to move your flag, anything outside the plotpole radius(25M) will despawn!
+ - **Pre-existing Structure Base Building**:
+  - They also must adhere to the plotpole radius limit to avoid despawning *(as above)*
+- **[BB-02]** Basic Base Building:
  - No stacking walls, tents or base build items
- - No blocking tent doors with walls - Players width minimum
- - All loot must be accessible by raiding (any un-raidable walls/tents hiding loot or blocking entrances will be deleted)
- - Build however you want with your base (half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!)
-**You may NOT build or USE these**
- - NO Windows facing a Military locations/Events/KeyCard rooms etc
- - NO "Toe Peaks"
- - NO "Grenade Holes" (throwing a Grenade were the attacker cant see you)
- - NO "Force Animation" (force people to vault/crawl/climbing etc.)
- - Bases built around ladders must not have doors/gates/windows facing the ladder
+  - No blocking tent doors with walls -players width minimum
+ - All loot must be accessible by raiding *(any un-raidable walls/tents hiding loot or blocking entrances will be deleted)*
+ - Build with whatever methods you want in your base *(half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!)*
+ - You may **NOT** build or **USE** these;
+  - **NO** windows/doors facing a Military locations/Events/KeyCard/Loot rooms etc.
+  - **NO** "Toe Peaks"
+  - **NO** "Grenade Holes" *(throwing a Grenade were the attacker cant see you)*
+  - **NO** "Force Animation" *(force people to vault/crawl/climbing etc.)*
+ - If door/gate placements prevent in game animations they will be flagged as illegal
+  - Bases built around ladders must not have doors/gates/windows facing the ladder
  - Creating traps in your base, barbed wire traps or parkour access is not permitted
  - No blocking main roads/bridges
-
- **CodeLocks:**
+ - No Blocking off drinking wells
+ - Not allowed to build in :
+   - Fire Stations
+   - Police Stations
+   - Military Buildings
+- **[BB-03]** CodeLocks:
  - Maximum of x14 code locks per base
- - x10 code locks for doors/gates
- - x4 code locks for Storages
+  - x10 code locks for doors/gates
+  - x4 code locks for storage/tents
  - Do not share your base codes with other clans/groups/players
- - No comp will be offered for any loss under these circumstances
-
+  - No comp will be offered for any loss under these circumstances
+- **[BB-04]** Summary
+  - Bases **MUST** be raidable from the ground level
+  - Bases can be built however you want them as long as they follow the rules above
+  - You will only be able to build to the size of your Flag Pole radius
 
 
 If unsure about any of these rules, Please reach out to the staff team via a ticket in discord. 
