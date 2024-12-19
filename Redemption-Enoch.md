@@ -23,9 +23,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Keycards](https://github.com/ReademptionDayz/Redemption/wiki/Keycards)
 - [Heli Crash Sites]()
 
-### Weapons
-
-- [Weapons]()
 
 ### Other Features
 - [Inventory Organize‐Hover Loot](https://github.com/ReademptionDayz/Redemption/wiki/Inventory-Organize%E2%80%90Hover-Loot)
