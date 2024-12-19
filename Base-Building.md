@@ -98,9 +98,9 @@ These restrictions are enforced. Please adhere to these rules to contribute to a
  - No blocking main roads/bridges
 
  **CodeLocks:**
- - Maximum of x20 code locks per base
- - x12 code locks for doors/gates
- - x8 code locks for Storages
+ - Maximum of x14 code locks per base
+ - x10 code locks for doors/gates
+ - x4 code locks for Storages
  - Do not share your base codes with other clans/groups/players
  - No comp will be offered for any loss under these circumstances
 
