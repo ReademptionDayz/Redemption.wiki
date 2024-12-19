@@ -6,8 +6,8 @@ On **Redemption**, we believe in taking your DayZ experience to the next level! 
 
 ## Ammo Damage Table
 
-| Bullet Caliber | STK w/ Tier 1 Vest (50m) | STK w/ Tier 2 Vest (50m) | STK w/ Tier 3 Vest (50m)| STK w/ Opscore (50m) | STK w/ Altn (50m) | STK w/ Mando (50m)| Preview
-| :-: | :-: | :-: | :-: | :-: |:-: | :-: | :-: |
+| Bullet Caliber | Slick Vest (50m) | Tactical Vest (50m) | 6b13 Vest (50m)| 6b43 Vest (50m) | STK w/ Altn (50m) | STK w/ Mando (50m)| STK w/ Altn (50m) | STK w/ Altn (50m) | Preview
+| :-: | :-: | :-: | :-: | :-: |:-: | :-: | :-: | :-: | :-: |
 | .22 | 14 | 26 | 43 | 15 | 16 | 16 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9df344d7-9edc-4dfc-bc55-d7cf2f2a724e.png" width="70x70" />
 | .45 ACP | 8 | 14 | 24 | 6 | 8 | 8 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2874dc88-7e6d-4dfa-981e-e0a37f2f8c77.png" width="70x70" />
 | 9x19 | 9 | 16 | 26 | 8 | 10 | 10 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/3e777c83-6d82-4e72-a130-a1d2e996d634.png" width="80x80" />
