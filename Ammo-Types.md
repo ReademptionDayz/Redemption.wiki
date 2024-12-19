@@ -30,8 +30,8 @@ On **Redemption**, we believe in taking your DayZ experience to the next level! 
 
 | Bullet Caliber | Scifi Helm (50m) | Ballistic Helm (50m)| Combat Helm (50m) | Armored Helm (50m) | STK w/ Altn (50m) | Preview
 | :-: | :-: | :-: | :-: | :-: |:-: | :-: |
-| .22 | 60 | 62 | 66 | 85 | 83 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9df344d7-9edc-4dfc-bc55-d7cf2f2a724e.png" width="70x70" />
-| .45 ACP | 32 | 33 | 36 | 40 | 43 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2874dc88-7e6d-4dfa-981e-e0a37f2f8c77.png" width="70x70" />
+| .22 | 6 | 8 | 10 | 10 | 14 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9df344d7-9edc-4dfc-bc55-d7cf2f2a724e.png" width="70x70" />
+| .45 ACP | 4 | 33 | 36 | 40 | 43 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2874dc88-7e6d-4dfa-981e-e0a37f2f8c77.png" width="70x70" />
 | 9x19 | 31 | 32 | 33 | 38 | 40 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/3e777c83-6d82-4e72-a130-a1d2e996d634.png" width="80x80" />
 |.357 | 21 | 21 | 23 | 27 | 28 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7a942f48-e5b3-40e0-b2b5-f6a9ffa76e52.png" width="70x70" />
 |9x39 AP | 16 | 16 | 18 | 20 | 21 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/36e1f6d1-de23-4e87-9615-daea493dad87.png" width="80x80" />
