@@ -12,6 +12,5 @@
 ![image](https://github.com/user-attachments/assets/46858c6c-6553-4a7e-8050-acca2ac4a00a)
 ![image](https://github.com/user-attachments/assets/c6535248-8ef0-44e1-9a25-c7c6b44ff99c)
 
-- Use the Fast Travel board to move freely between traders
-![image](https://github.com/user-attachments/assets/7f17672b-42fe-4bc7-a44a-40873226d721)
+
 
