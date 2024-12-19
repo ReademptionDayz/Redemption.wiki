@@ -1,11 +1,9 @@
 ## Raiding Details
 
 | Raid Tool| Details | Raid Time |  Preview | 
-| :-: | :-: | :-: | :-: |
-| Homemade Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_ | 7 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7889629a-ab61-4586-97ef-e72029b2fe4e.png" width="150x150"/> | 
-| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="180x180" />|  
-| Raid Hacksaw | Used to raid Tents | 10 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
-| Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
+| :-: | :-: | :-: | :-: | 
+| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/user-attachments/assets/147c14c7-59b3-4fe4-a0a2-9cd276e0a88a" width="180x180" />|  
+| Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/user-attachments/assets/019d25ce-c5ad-4b73-b792-b2cb950d9f81" width="150x150" /> |
 
 
 ***
@@ -37,17 +35,17 @@
 ***
 
 ### Crafting C4
-| Homemade Breaching Charge| Heavy Breaching Charge|
-| :-: | :-: |
-| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="300x300" />| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="300x300" /> |
+| Heavy Breaching Charge|
+| :-: |
+| <img src="https://github.com/user-attachments/assets/4fd9fc99-91ca-41bf-9dc8-de88c6169120" width="300x300" /> |
 
 ***
 
 ### Raid Tool Tiers 
 
-- Tier 1 door/gate = 1x Heavy or 1x Homemade
-- Tier 2 door/gate = 1x Heavy or 2x Homemade
-- Tier 3 door/gate = 1x heavy or 2x Homemade
+- Tier 1 door/gate = 1x Heavy
+- Tier 2 door/gate = 2x Heavy 
+- Tier 3 door/gate = 3x heavy
 
 
 
@@ -59,56 +57,56 @@
 
 ### Raiding Rules
 
- - C4/Raid Tools is WEEKEND ONLY/Friday-16:00 to Monday-00:00 (UK/Server Times)
- - A raid starts when the first C4 has been placed on the door
+### Base Raiding Rules
+
+- **[BR-01]** A raid starts when the first C4/Raid Tool has been placed on the door
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
- - The 45 minute timer is restarted each time a door/gate is destroyed
- - Its the players responsibility to keep track of that 45 minutes (attackers & defenders)
- - If you have any problems regarding this please create a ticket
-
-**ATTACKING / DEFENDING** <br>
- - If you start attacking or defending with 5 players. You need to finish with those 5 players
- - You are not allowed to switch out players/no substitutions can be used
- - If 1 player needs to log out another player CANNOT fill that spot
-
-**Soft Side raids are exempt from the 45 minute rule:** <br>
- - If you log in and you notice your base has been softsided you cannot re-build until you have cleared out your entire base
-
-**Base owners cannot log out with their gear whilst actively being raided, this is Combat Logging** <br>
- - Protect your loot/base or F11 before leaving the game
- - This rule also applies to raiders/attackers, you are not allowed to log off inside an enemies base unless it is a restart
-
-**Raiding needs to be done in a realistic way:** <br>
+ - The 45 minute timer is restarted each time a door/gate/window is destroyed
+ - Its the players responsibility to keep track of that 45 minutes *(attackers & defenders)*
+   - You need to clear out your entire base(The inside) before your allowed to build back!
+   - If you log back in, and see your base has been raided. Clear out your entire base before you rebuild!
+   - If you have any problems regarding this please create a ticket
+   - Do not block players in bases using vehicles *(attackers/defenders)*
+- **[BR-02]** Base owners cannot log out with their gear whilst actively being raided, this is Combat Logging
+  - Protect your loot/base or F11 before leaving the game
+  - This rule also applies to raiders/attackers, you are not allowed to log off inside an enemies base unless it is a restart
+  - With a restart BOTH partys NEED to log back in
+    - A restart is not a escape hatch to log off with gear!
+- **[BR-03]** Raiding needs to be done in a realistic way
  - No item stacking/use of floating objects can be used
- - No use of glitches (dismantling through walls, accessing tents, vaulting/crawling through any kind of window)
+ - No use of glitches *(dismantling through walls, accessing tents, etc)*
  - Windows in vanilla buildings are always considered "open"
- - Use them as you wish, we will not be held responsible for poor base building (cover them up)
- - Boosting is allowed (unlimted player boosts)
- - You CANNOT stand on top of a hovering helicopter (be realistic)
-
-**Vehicle usage during raids**
- - Cars/Trucks/Anything with wheels
- - These vehicles are permitted for transportation of players & loot
- - Boosting off vehicles any of these vehicles is permitted as long as it follows the above rules
-
-```Helis```
-
- - These vehicles are only permitted for transportation of players & loot
- - THIS INCLUDES DROP OFFS ON BASE ROOFS (not sure why we have to state this but we do)
- - No boosting off them, no hovering next to windows, no using them to plant C4 or anything in between
-
-**No griefing bases** <br>
- - This includes but is not exclusive to:
- - You are only permitted to dismantle structures as a path to get inside a base (access only)
- - The base structure must stay in tact, anything dismantled other than access is a rule violation
- - Dropping loot on the floor from any storage to purposely despawn it without taking the storage
- - This also includes deleting items using a trashcan (we can check logs)
- - Taking over other clans/groups bases is disabled
- - You are not allowed to attach CodeLocks in other clans/groups bases
- - Do not block players in bases using vehicles
- - Ruin items (attackers/defenders)
-
-**Players must contact an admin during a raid if:** <br>
- - You are unable to place a C4 or Homemade Breaching Charge on a Door / Floor/Roof hatch/Window
- - If you notice Illegal parts in the base
+  - Use them as you wish, we will not be held responsible for poor base building *(cover them up)*
+ - Boosting is allowed *(unlimted player boosts)*
+- **[BR-04]** Vehicle usage during raids
+  - Heli
+    - Only allowed to drop/pick up a player from and near their base
+    - Allowed to drop off players on the roof / pickup
+    - No boosting off them, no hovering next to windows, no using them to plant C4 or anything in between
+  - Vehicles
+    - Boosting of 1 Vehicle is allowed!
+- **[BR-05]** No griefing bases/dismantling
+   - Only Dismantle storage if you plan on taking them
+    - Dropping loot on the floor from any storage to purposely despawn it without taking the storage is concidered Griefing 
+    - This also includes deleting items using a trashcan *(we can check logs)*
+    - Ruin items (Shooting an item ruined etc) *(attackers/defenders)*
+   - You are not allowed to attach CodeLocks in other clans/groups bases
+- **[BR-06]** Players must contact an admin during a raid if:
+ - You are unable to place any raid tools on a door/floor/roof/hatch/window
+ - If you notice any Illegal parts in the base
+ - If you notice Attacker/Defender is not following the rules during a raid
+   - Please keep the ingame chat toxic free 
+- **[BR-07]** Raiding Times/Info:
+ - C4/Raid = 24/7
+**__RAID TOOLS INFO__**
+- **BREACHING CHARGE/C4 RAID**
+ - Heavy C4          : 5 mins
+- **RAID TOOLS INFO**
+ - Raid Lock Pick    : 10 mins 70% Chance to lockpick a Car/Heli
+ - Hacking Tablet    : 5 mins
+- **Doors & Gates INFO**
+ - Tier 1 door/gate = 1x Heavy
+ - Tier 2 door/gate = 2x Heavy
+ - Tier 3 door/gate = 3x Heavy
+ 
   
