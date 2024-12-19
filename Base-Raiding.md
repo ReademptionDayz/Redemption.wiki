@@ -61,7 +61,7 @@
 
 - **[BR-01]** A raid starts when the first C4/Raid Tool has been placed on the door
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
- - The 45 minute timer is restarted each time a door/gate/window is destroyed
+ - The 45 minute timer is restarted each time a door/gate destroyed
  - Its the players responsibility to keep track of that 45 minutes *(attackers & defenders)*
    - You need to clear out your entire base(The inside) before your allowed to build back!
    - If you log back in, and see your base has been raided. Clear out your entire base before you rebuild!
