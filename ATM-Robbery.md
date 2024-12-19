@@ -16,7 +16,6 @@ ATM rewards are from a minimum of 20K to a maximum of 70K (making this event a P
 - The 2 hour cooldown carries over per restart
 - ATMs have a 60% chance of spawning per restart. If an ATM is not there, check back on the next server restart.
 - Dynamic ATMs can not be used to store cash. You have to use the Safezone ATMs.
-- "ATM Baiting" is illegal and we will punish players if necessary
 
 ### Locations
 Here is a list of possible ATM spawn locations:
