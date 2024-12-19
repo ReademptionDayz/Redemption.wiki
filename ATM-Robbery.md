@@ -7,7 +7,7 @@ Here is a picture below if you are a new player.
 
 <img src="https://imgur.com/OcTc4fh.png" width="1020" />
 
-ATMs can be robbed every 2 hours. Simply walk up to the ATM and press and Hold `f` to "Rob ATM", as shown above. Once the robbery is in process you will need to stay within **15 meters** of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM, you'll have to grab the cash from it.
+ATMs can be robbed every 4 hours. You will need a crowbar to start the robbery. Once the robbery is in process you will need to stay within **15 meters** of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM, you'll have to grab the cash from it.
 
 ATM rewards are from a minimum of 20K to a maximum of 70K (making this event a PvP hotspot so be prepared to fight your way out).
 
