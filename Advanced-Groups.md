@@ -11,7 +11,6 @@ With this mod comes the ability to see party members, and map markers on the com
 - [ATM Map Ping](#ATM-Map-Ping)
 - [Dynamic Event Ping](#Dynamic-Event-Ping)
 - [Group Account](#Group-Account)
-- [Group Levels](#Group-Levels)
 - [Group Ranks](#Group-Ranks)
 - [Party UI](#Party-UI)
 
@@ -35,16 +34,6 @@ This means you will be able to check locations if you miss the in game announcem
 ### Group Account
 
 The group account UI looks exactly the same.  However you will need to use money to open a group account, it will cost (Money here) to open a clan/group account.
-
-However for each member you add, your maximum limit will increase by 25,000. So 1 member is 25,000, 2 members is 50,000, etc.
-
-### Group Levels
-
-| **Level** |  **Cost** | **Clan Size** | **Subgroup Size**  | **Number of Subgroups** | **Group Marker Limit** |
-| :-------: | --------: | :-----------: | :----------------: | :------------------:    | :--------------------: |
-|     0     |         0 |       6       |         5          |          3              |           10           |
-|     1     |   150,000 |       7      |         5          |          4              |           15           |
-|     2     |   250,000 |        8     |         5          |          5              |           20           |
 
 ### Group Ranks
 
