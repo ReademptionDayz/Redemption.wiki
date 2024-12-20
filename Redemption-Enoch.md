@@ -40,3 +40,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Money Making](https://github.com/ReademptionDayz/Redemption/wiki/Making-Money)
 - [P2P](https://github.com/ReademptionDayz/Redemption/wiki/P2P)
 - [Better Inspect](https://github.com/ReademptionDayz/Redemption/wiki/Better-Inspect)
+
+### Coming soon
+- [Inventory Organize‐Hover Loot]
+- [Inventory Organize‐Hover Loot]
