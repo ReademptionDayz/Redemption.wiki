@@ -1,38 +1,12 @@
 # Contents
 
+# IFAK
 
-- [Trauma Dressing](#trauma-dressing)
-- [Naproxen Tablets](#naproxen-tablets)
-- [Adrenaline Stim](#adrenaline-stim)
-- [Saline Bag Plus](#Saline-Bag-Plus)
-- [IFAK](#ifak)
-- [AI-2](#ai-2)
-- [Medkit](#medkit)
-- [First Aid Kit](#First-Aid-Kit)
-
-![image](https://user-images.githubusercontent.com/61466338/164559801-44dfdf43-7af5-4806-bd9b-dbbe524e2ac8.png)
-
-# Overview / Quick Ref
-| Item             | Healing Ability                  | Conditions                                               | Uses | Time to apply (s) | Acquisition     |
-|------------------|----------------------------------|----------------------------------------------------------|:----:|:-----------------:|-----------------|
-| [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ  Trader            |
-| [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ Trader             |
-| [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
-| [Saline Bag Plus](#Saline-Bag-Plus) | Gives playing 10HP instantly, along with ~ 30HP  over the course 2 minutes | Increased Blood Regen |   1  |        1       | SZ Trader      |
-| [IFAK](#ifak)             | Gives 15 HP                      | None                       |   2  |         10        | SZ Trader             |
-| [AI-2](#ai-2)            | Gives 40 HP                      | None                         |   1  |         15        | BM              |
-| [Medkit](#medkit)           | Gives 50 HP                      | None                          |   1  |         15        | Medical T3 
-| [First Aid Kit](#First-Aid-Kit)            | Gives 75 HP                      | None                         |   1  |         30        | Toxic T4             |
-
-# Trauma Dressing
-
-> Game Description: "A single use emergency trauma dressing that stops all bleeding." 
+> Game Description: "4 uses 25% HP." 
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/61466338/162597573-2dd347ac-7c11-48a3-ba80-52cf6874a17d.png" width="350" height="225"/>
-  <img src="https://user-images.githubusercontent.com/61466338/162599122-cda47530-f0e2-49e2-b590-4d5a17e865bd.png"  width= "450" height="250"/> 
-</p>
-
+  <img src="https://github.com/user-attachments/assets/6a5998ed-2307-44ff-940d-098cd77a5a25" width="400" height="400"/>
+  
 ## Details
 
 - One time use
