@@ -21,7 +21,7 @@ There are several types of airdrops you may encounter on the server, each with d
 
 While we won’t spoil the exact contents of the airdrops, it's worth noting that each type of airdrop offers a different selection of loot. Players should thoroughly search the area around the airdrop, as items may scatter upon landing.
 
-Some airdrops may also include a special player flare, giving you a personal drop. Within this drop you will find a full tier 3 gearset inside, ready to outfit you for your next encounter.
+Some airdrops may also include a special player flare, giving you a personal drop. Within this drop you will find a full of gear inside, ready to outfit you for your next encounter.
 
 Prepare for competition and potential combat, as airdrops are hotspots for player interactions.
 
