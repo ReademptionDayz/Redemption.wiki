@@ -108,7 +108,6 @@ Here is a list with them ordered from common to rarest:
 * Black Frost
 * Coca (Cocaine)
 
-Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ### Setup
 
