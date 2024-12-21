@@ -3,7 +3,7 @@ When you Buy a Car you'll get a receipt in your inventory.
 You can throw the receipt (yes, you’re right, throw it like a PokeBall) and it will deploy the car when it reaches the ground. Make sure the area where you are placing it is clear, also make sure you are inside of the safe zone when you throw it. 
 
 
-> Note: When storing your vehicle in your [Car-Storage](https://github.com/ReademptionDayz/Redemption/wiki/Car-Storage), you will have to re-enter your code.  
+> Note: Make sure you store you car, [Car-Storage](https://github.com/ReademptionDayz/Redemption/wiki/Car-Storage).  
 
 ## Helicopters
 
