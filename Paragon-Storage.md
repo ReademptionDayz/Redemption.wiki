@@ -6,9 +6,6 @@
 **New Storage** All new storages that will allow you to have more locked storage.
 ![image](https://github.com/user-attachments/assets/8697ce5b-a075-488c-8f03-59c4e289fc15)
 
-**Building Trader:** All these can be bought at building trader.
-![image](https://github.com/user-attachments/assets/3f11f0cb-b75f-463c-b964-52d8b333266a)
-
 ## Lockable storage 
 
 
