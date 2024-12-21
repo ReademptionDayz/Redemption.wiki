@@ -2,7 +2,7 @@
 
 On **Redemption**, we believe in taking your DayZ experience to the next level! Our server features a large range of realistic custom calibers designed to add depth and excitement to your gameplay.
 
-> Find information regarding our Armour System and protection values [here](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
+> Find information regarding our Armour System and protection values [here](https://github.com/ReademptionDayz/Redemption/wiki/Armour-System)
 
 ## Ammo Damage Table
 
