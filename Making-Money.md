@@ -38,23 +38,6 @@ The best loot spawns within Tier 4 Military loot areas. You can find these all f
 * Bunker
 * Toxic
 
-### Items to look out for
-
-Keep your eyes peeled in Tier 4 Military loot areas for high value items, such as:
-* PKM
-* M60E4
-* M240
-* M249
-* SRSA2
-* M24A3
-* ACR17S
-* Scar-H
-* MK14 EBR
-* MCX Spear
-* Heavy Plate Carriers
-* Altyn Helmets
-* .308 Suppressor
-* .338 Suppressor
 
 ### Miscellaneous Tips
 * The raid bag has 160 slots and can attach 2 rifles on the side!
@@ -66,10 +49,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 > Some items to look out for that are valuable for either player trading or raiding etc:
 > | Item | Use |
 > |:----:|:---:|
-> | Raiding Lock Pick | Raid Tool |
-> | Burlap Sack | Raid Tool Ingredient | 
-> | Sulphur / Charcoal Powder | Raid Tool Ingredient | 
-> | Explosive | Raid Tool Ingredient | 
+> | Raiding Lock Pick | Raid Tool |  
 > | C4 Stick(s) | Raid Tool Ingredient | 
 > | Electronic Repair Kit | Raid Tool Ingredient | 
 > | Detonator | Raid Tool Ingredient | 
@@ -138,17 +118,17 @@ Drugs can only be sold as either bags or bricks:
 **Bag:** combine two buds to get a bag
 **Brick:** combine 16 bags and duct tape to get a brick (35 bags for Cocaine)
 
-| Strain | Grow Time |
-|:---:|:---:|
-| Skunk | 75 Minutes |
-| Purple Kush | 75 Minutes |
-| Blue God | 90 Minutes |
-| Stardawg | 90 Minutes |
-| Future | 90 Minutes |
-| S1 | 105 Minutes |
-| Nomad | 105 Minutes |
-| Black Frost | 105 Minutes |
-| Coca | 120 Minutes |
+| Strain |
+|:---:|
+| Skunk |
+| Purple Kush |
+| Blue God |
+| Stardawg |
+| Future |
+| S1 |
+| Nomad |
+| Black Frost |
+| Coca |
 
 Sell prices are set out so that you get a slight profit if you sell a brick rather than a bag.
 
