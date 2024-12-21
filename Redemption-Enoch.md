@@ -21,7 +21,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [KOTH]()
 - [ATM Robbery](https://github.com/ReademptionDayz/Redemption/wiki/ATM-Robbery)
 - [Keycards](https://github.com/ReademptionDayz/Redemption/wiki/Keycards)
-- [Heli Crash Sites]()
 
 
 ### Other Features
@@ -42,5 +41,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Better Inspect](https://github.com/ReademptionDayz/Redemption/wiki/Better-Inspect)
 
 ### Coming soon
-- [Inventory Organize‐Hover Loot]
-- [Inventory Organize‐Hover Loot]
+- [KOTH]()
