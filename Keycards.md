@@ -21,3 +21,5 @@
 | **Radacz**| Random Loot |<img src="https://github.com/user-attachments/assets/a07ec9eb-9cea-414f-ab62-3d9254bbbf96" width="300x300" />|
 | **Sarnowek**| Random Loot |<img src="https://github.com/user-attachments/assets/c8223748-6fd4-48d9-aaa4-68d6ff621a8c" width="300x300" />|
 | **Zalesie**| Random Loot |<img src="https://github.com/user-attachments/assets/d014ff68-a051-4c8f-8bab-46b9cb7850e4" width="300x300" />|
+| **Air Feild**| Building Supplies |<img src="https://github.com/user-attachments/assets/bed5f52d-3daf-44cb-b010-807b429bce4d" width="300x300" />|
+| **Toxic**| Tapper |<img src="https://github.com/user-attachments/assets/169c1f2f-aed0-461c-8da4-eb312205eeb6" width="300x300" />|
