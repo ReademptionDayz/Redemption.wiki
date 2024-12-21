@@ -76,6 +76,8 @@ These restrictions are enforced. Please adhere to these rules to contribute to a
 
 ### Base Building Rules
 
+### Base Building Rules
+
 - **[BB-01]**  **Free Standing Bases**:
   - Bases can be built however you wish as long as they fall within your plotpole radius (25meters)
   - When you are no longer able to build, you have reached your plotpole radius
