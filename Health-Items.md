@@ -9,8 +9,8 @@
   
 ## Details
 
-- One time use
-- Stops all bleeding sources
+- 4 time use
+- Heals 25% each uses
 
 ## Acquisition
 
